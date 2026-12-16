@@ -1,6 +1,6 @@
 {
   "name": "@feliciaa/baileys",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Modded Baileys V7 with interactive message, album, messageBuilder, newsletter, and VoIP support",
   "repository": {
     "type": "git",
